@@ -1,0 +1,9 @@
+name,type,mw,mwh,location,lat,lon,connection,substation,grid_forming,notes
+Jacumba wind,wind,42,,Jacumba,,,transmission,Jacumba,,STAND-IN: replace with the wind team data
+Boulevard PV,solar,85,,Boulevard,,,transmission,Boulevard,,STAND-IN
+Borrego PV,solar,55,,Borrego Springs,,,transmission,Borrego,,STAND-IN
+Ramona PV,solar,25,,Ramona,,,transmission,Ramona,,STAND-IN
+Mission battery,battery,70,500.0,Mission,,,transmission,Mission,yes,STAND-IN; grid-forming reference (Miramar battery moved here)
+Mission engines,engine,18,,Mission,,,transmission,Mission,,STAND-IN renewable-gas engines (Miramar engines moved here)
+Demand response,demand_response,8,,,,,behind_meter,,,STAND-IN; positive = load reduced
+Residential solar,residential_solar,60,,San Diego,,,behind_meter,,,"Residential solar workstream: 60 MW, 105.5 GWh/yr, timed to 2012 weather with Solcast 5-min irradiance"

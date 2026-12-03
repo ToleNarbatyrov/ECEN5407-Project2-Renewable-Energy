@@ -1,0 +1,5 @@
+from,to,miles,circuits,existing,via_lat,via_lon,notes
+Jacumba,Boulevard,12,2,no,,,
+Boulevard,Mission,60,2,no,,,
+Borrego,Ramona,40,2,no,,,
+Ramona,Mission,30,2,no,32.84,-116.95,Routed east of MCAS Miramar via Lakeside and Santee
