@@ -1,6 +1,0 @@
-name,kind,lat,lon,load_share,banks,bank_mva,existing,reactor_mvar,notes
-Mission,load_center,32.779,-117.152,1.0,6.0,28.0,no,0,Only load center (Miramar is off limits)
-Jacumba,generation,32.617,-116.188,,,,no,0,
-Boulevard,generation,32.663,-116.274,,,,no,10,10 Mvar shunt reactor holds 138 kV below 1.05 pu at night
-Borrego,generation,33.256,-116.375,,,,no,0,
-Ramona,generation,33.042,-116.868,,,,no,0,

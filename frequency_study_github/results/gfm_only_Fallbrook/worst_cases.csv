@@ -1,0 +1,24 @@
+contingency,case,hour,load_mw,lost_mw,gfm_headroom_mw,nadir_hz,result,remedy
+Kumeyaay wind,Largest loss,2012-01-16 14:00,46.8,82.5,70.0,collapse,FAIL,more grid-forming MW or a smaller unit
+Tule wind,Largest loss,2012-01-16 13:00,47.8,82.5,70.0,collapse,FAIL,more grid-forming MW or a smaller unit
+Borrego Springs Solar,Largest loss,2012-07-07 12:00,52.2,21.6,70.0,59.82,PASS,
+Borrego Springs Solar,Low headroom,2012-10-29 19:00,49.8,0.9,28.0,59.99,PASS,
+Ramona 1 PV+battery,Largest loss,2012-03-19 15:00,46.5,1.9,70.0,59.98,PASS,
+Ramona 1 PV+battery,Low headroom,2012-10-28 17:00,46.5,0.3,24.2,60.0,PASS,
+Valley Center 1 PV+battery,Largest loss,2012-05-27 12:00,50.6,2.3,70.0,59.98,PASS,
+Valley Center 1 PV+battery,Low headroom,2012-10-28 17:00,46.5,0.4,24.2,60.0,PASS,
+San Vicente pumped storage (1 of 4 units),Largest loss,2012-08-05 19:00,67.1,66.8,70.0,59.43,FAIL,more grid-forming MW or a smaller unit
+Fallbrook battery,Largest loss,2012-07-21 20:00,68.7,63.1,0.0,collapse,FAIL,no grid-forming battery left: add a second one
+Escondido battery,Largest loss,2012-07-18 22:00,44.5,30.0,70.0,59.76,PASS,
+Escondido battery,Low headroom,2012-07-18 21:00,50.9,17.6,49.1,59.85,PASS,
+Melrose battery,Largest loss,2012-07-20 23:00,46.6,20.0,70.0,59.83,PASS,
+Kearny battery,Largest loss,2012-01-03 05:00,36.9,20.0,70.0,59.83,PASS,
+Kearny battery,Low headroom,2012-07-21 22:00,51.4,20.0,38.6,59.83,PASS,
+Peregrine battery,Largest loss,2012-09-08 18:00,74.9,67.6,70.0,59.43,FAIL,more grid-forming MW or a smaller unit
+Gateway battery,Largest loss,2012-08-05 20:00,61.8,61.8,70.0,59.48,FAIL,more grid-forming MW or a smaller unit
+Nighthawk battery,Largest loss,2012-09-08 17:00,80.8,65.2,70.0,59.45,FAIL,more grid-forming MW or a smaller unit
+Renewable-gas engines,Largest loss,2012-08-07 18:00,61.1,19.0,70.0,59.84,PASS,
+Corridor Boulevard-Mission,Largest loss,2012-01-16 14:00,46.8,165.0,70.0,collapse,FAIL,more grid-forming MW or a smaller unit
+Corridor Borrego-Mission,Largest loss,2012-07-07 12:00,52.2,21.6,70.0,59.82,PASS,
+Corridor Borrego-Mission,Low headroom,2012-10-29 19:00,49.8,0.9,28.0,59.99,PASS,
+All rooftop PV,Largest loss,2012-05-15 11:00,55.0,50.1,70.0,59.58,PASS,

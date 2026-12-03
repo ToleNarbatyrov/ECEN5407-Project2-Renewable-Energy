@@ -1,0 +1,4 @@
+name,kind,notes
+Mission,load_center,load center; sources with no substation are on this side
+Boulevard,generation,Kumeyaay and Tule wind (ASSUMED)
+Borrego,generation,Borrego Springs Solar

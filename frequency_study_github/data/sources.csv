@@ -1,0 +1,17 @@
+name,type,mw,units,grid_forming,substation,notes
+Kumeyaay wind,wind,99,1,no,Boulevard,33 x 3 MW turbines (SAM)
+Tule wind,wind,99,1,no,Boulevard,33 x 3 MW turbines (SAM)
+Borrego Springs Solar,solar,21.6,1,no,Borrego,peak output in dispatch; own 138 kV line
+Ramona 1 PV+battery,solar,1.9,1,no,,peak output in dispatch
+Valley Center 1 PV+battery,solar,2.3,1,no,,peak output in dispatch
+Residential solar,rooftop,50.1,1,no,,peak AC output in dispatch; behind the meter
+San Vicente pumped storage,pumped_storage,500,4,no,,ASSUMED 4 x 125 MW units
+Fallbrook battery,battery,70,1,yes,,rating ASSUMED from project data
+Escondido battery,battery,30,1,yes,,rating ASSUMED from project data
+Melrose battery,battery,20,1,yes,,rating ASSUMED from dispatch peak
+Kearny battery,battery,20,1,yes,,rating ASSUMED from dispatch peak
+Peregrine battery,battery,200,1,yes,,rating ASSUMED from project data
+Gateway battery,battery,500,1,yes,,rating ASSUMED from project data
+Nighthawk battery,battery,300,1,yes,,rating ASSUMED from project data
+Renewable-gas engines,engine,19,1,no,,rating ASSUMED from dispatch peak
+Demand response,demand_response,8,1,no,,not dispatched (zero in all hours)
