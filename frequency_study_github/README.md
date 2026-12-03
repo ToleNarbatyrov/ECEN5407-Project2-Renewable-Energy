@@ -13,10 +13,11 @@ Python 3.10 or newer.
 ```
 pip install -r requirements.txt
 python freq_n1.py                              # main study
+python freq_n1.py --gfm "Peregrine battery" "Nighthawk battery"   # minimum design: two grid-forming sites
 python freq_n1.py --gfm "Fallbrook battery"    # sensitivity: only Fallbrook grid-forming
 ```
 
-Each run takes a few seconds, prints a table, and writes to `results/<run>/`. Results of both runs are already included.
+Each run takes a few seconds, prints a table, and writes to `results/<run>/`. Results of all three runs are already included.
 
 ## Files
 
@@ -27,6 +28,7 @@ Each run takes a few seconds, prints a table, and writes to `results/<run>/`. Re
 | `data/sources.csv` | Each source: type, rating, number of units, grid-forming (yes/no), substation |
 | `data/corridors.csv`, `data/substations.csv` | 138 kV corridors from generation substations to the Mission load center |
 | `results/main/` | Main study |
+| `results/gfm_only_Peregrine_Nighthawk/` | Minimum design: two grid-forming sites (500 MW) |
 | `results/gfm_only_Fallbrook/` | Sensitivity with one grid-forming battery |
 
 Each results folder contains:
@@ -55,20 +57,20 @@ A case passes if the nadir is at or above 59.5 Hz. For failures, `remedy` gives 
 
 ## Results
 
-| Contingency | Lost | All batteries grid-forming | Fallbrook only |
-| --- | --- | --- | --- |
-| Wind corridor Boulevard-Mission (both farms) | 165 MW | 59.91 Hz | Collapse |
-| Kumeyaay or Tule wind | 82.5 MW | 59.96 Hz | Collapse |
-| Fallbrook battery | 63 MW | 59.96 Hz | Collapse (no grid-forming left) |
-| Pumped-storage unit | 67 MW | 59.96 Hz | 59.43 Hz |
-| Peregrine / Nighthawk / Gateway battery | 62-68 MW | 59.94-59.96 Hz | 59.43-59.48 Hz |
-| All rooftop PV | 50 MW | 59.97 Hz | 59.58 Hz |
-| Borrego Springs Solar (own line) | 22 MW | 59.99 Hz | 59.82 Hz |
+| Contingency | Lost | All batteries grid-forming | Peregrine + Nighthawk | Fallbrook only |
+| --- | --- | --- | --- | --- |
+| Wind corridor Boulevard-Mission (both farms) | 165 MW | 59.91 Hz | 59.80 Hz | Collapse |
+| Kumeyaay or Tule wind | 82.5 MW | 59.96 Hz | 59.90 Hz | Collapse |
+| Fallbrook battery | 63 MW | 59.96 Hz | 59.92 Hz | Collapse (no grid-forming left) |
+| Pumped-storage unit | 67 MW | 59.96 Hz | 59.92 Hz | 59.43 Hz |
+| Peregrine / Nighthawk / Gateway battery | 62-68 MW | 59.94-59.96 Hz | 59.80-59.93 Hz | 59.43-59.48 Hz |
+| All rooftop PV | 50 MW | 59.97 Hz | 59.94 Hz | 59.58 Hz |
+| Borrego Springs Solar (own line) | 22 MW | 59.99 Hz | 59.97 Hz | 59.82 Hz |
 
 **Design requirements:**
-1. Grid-forming batteries of at least about 1.2 x the largest single loss, i.e. about 200 MW for the 165 MW wind corridor (each grid-forming MW at 1% droop covers about 0.83 MW within 0.5 Hz).
+1. After the largest grid-forming battery trips, the grid-forming batteries left must be at least about 1.2 x the largest single loss, i.e. about 200 MW for the 165 MW wind corridor (each grid-forming MW at 1% droop covers about 0.83 MW within 0.5 Hz). Peregrine + Nighthawk meet this (losing Nighthawk leaves 200 MW); Fallbrook + Peregrine (270 MW) do not, because losing Peregrine leaves only 70 MW.
 2. Grid-forming capability in at least two batteries at separate sites.
-3. Grid-forming headroom at least equal to the largest online loss in every hour (the final dispatch keeps more than 1,000 MW).
+3. Grid-forming headroom at least equal to the largest online loss in every hour (the final dispatch keeps at least 432 MW with two grid-forming sites, about 1,070 MW with all seven).
 4. Rooftop PV and home batteries on IEEE 1547-2018 ride-through.
 
 ## Assumptions to confirm
